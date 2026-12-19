@@ -8,5 +8,5 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: >
-          curl -fsS "${{ secrets.VITE_SUPABASE_URL }}/rest/v1/concerts?select=id&limit=1"
+          curl -fsS "${{ secrets.VITE_SUPABASE_URL }}/rest/v1/keepalive?select=id&limit=1"
           -H "apikey: ${{ secrets.VITE_SUPABASE_ANON_KEY }}"
